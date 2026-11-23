@@ -1,0 +1,48 @@
+{
+  "_comentario": "Mapeamento de gestos para arquivos de audio. Para trocar um som, basta colocar seu arquivo (.wav, .mp3, .ogg) na pasta 'sons/' e atualizar o campo 'arquivo'.",
+  "pasta_sons": "sons",
+  "acordes": {
+    "0_0": { "nome": "Silencio", "arquivo": null },
+
+    "0_1": { "nome": "C (Do Maior)", "arquivo": "sons/C_maior.wav" },
+    "0_2": { "nome": "Dm (Re Menor)", "arquivo": "sons/Dm_menor.wav" },
+    "0_3": { "nome": "Em (Mi Menor)", "arquivo": "sons/Em_menor.wav" },
+    "0_4": { "nome": "F (Fa Maior)", "arquivo": "sons/F_maior.wav" },
+    "0_5": { "nome": "G (Sol Maior)", "arquivo": "sons/G_maior.wav" },
+
+    "1_0": { "nome": "Silencio", "arquivo": null },
+    "1_1": { "nome": "C (Do Maior)", "arquivo": "sons/C_maior.wav" },
+    "1_2": { "nome": "Cm (Do Menor)", "arquivo": "sons/Cm_menor.wav" },
+    "1_3": { "nome": "C7 (Do com Setima)", "arquivo": "sons/C7.wav" },
+    "1_4": { "nome": "Cmaj7 (Do Setima Maior)", "arquivo": "sons/Cmaj7.wav" },
+    "1_5": { "nome": "Csus4 (Do Sus4)", "arquivo": "sons/Csus4.wav" },
+
+    "2_0": { "nome": "Silencio", "arquivo": null },
+    "2_1": { "nome": "D (Re Maior)", "arquivo": "sons/D_maior.wav" },
+    "2_2": { "nome": "Dm (Re Menor)", "arquivo": "sons/Dm_menor.wav" },
+    "2_3": { "nome": "D7 (Re com Setima)", "arquivo": "sons/D7.wav" },
+    "2_4": { "nome": "Dmaj7 (Re Setima Maior)", "arquivo": "sons/Dmaj7.wav" },
+    "2_5": { "nome": "Dsus4 (Re Sus4)", "arquivo": "sons/Dsus4.wav" },
+
+    "3_0": { "nome": "Silencio", "arquivo": null },
+    "3_1": { "nome": "E (Mi Maior)", "arquivo": "sons/E_maior.wav" },
+    "3_2": { "nome": "Em (Mi Menor)", "arquivo": "sons/Em_menor.wav" },
+    "3_3": { "nome": "E7 (Mi com Setima)", "arquivo": "sons/E7.wav" },
+    "3_4": { "nome": "Emaj7 (Mi Setima Maior)", "arquivo": "sons/Emaj7.wav" },
+    "3_5": { "nome": "Esus4 (Mi Sus4)", "arquivo": "sons/Esus4.wav" },
+
+    "4_0": { "nome": "Silencio", "arquivo": null },
+    "4_1": { "nome": "F (Fa Maior)", "arquivo": "sons/F_maior.wav" },
+    "4_2": { "nome": "Fm (Fa Menor)", "arquivo": "sons/Fm_menor.wav" },
+    "4_3": { "nome": "F7 (Fa com Setima)", "arquivo": "sons/F7.wav" },
+    "4_4": { "nome": "Fmaj7 (Fa Setima Maior)", "arquivo": "sons/Fmaj7.wav" },
+    "4_5": { "nome": "Fsus4 (Fa Sus4)", "arquivo": "sons/Fsus4.wav" },
+
+    "5_0": { "nome": "Silencio", "arquivo": null },
+    "5_1": { "nome": "G (Sol Maior)", "arquivo": "sons/G_maior.wav" },
+    "5_2": { "nome": "Gm (Sol Menor)", "arquivo": "sons/Gm_menor.wav" },
+    "5_3": { "nome": "G7 (Sol com Setima)", "arquivo": "sons/G7.wav" },
+    "5_4": { "nome": "Gmaj7 (Sol Setima Maior)", "arquivo": "sons/Gmaj7.wav" },
+    "5_5": { "nome": "Gsus4 (Sol Sus4)", "arquivo": "sons/Gsus4.wav" }
+  }
+}

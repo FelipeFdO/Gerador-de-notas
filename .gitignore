@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Bases de imagens grandes (disponiveis via Google Drive)
+Dados/Mao/
+kit_coleta_amigos/Dados_Coletados/
+
+# Arquivos temporarios do sistema
+.DS_Store
+Thumbs.db
+*.zip
+*.rar

@@ -1,0 +1,27 @@
+========================================
+  KIT DE COLETA DE GESTOS (0 a 5 DEDOS)
+========================================
+
+1. Requisitos:
+   - Windows 10 ou 11 com acesso a internet (na primeira execucao)
+   - Uma webcam conectada
+   - Nao precisa ter Python instalado: o script instala sozinho se faltar!
+
+2. Como rodar:
+   - Extraia o arquivo .zip para uma pasta normal.
+   - De um duplo clique em "iniciar_coleta.bat".
+   - Na primeira vez, se o PC nao tiver Python ou as bibliotecas, ele instala
+     tudo automaticamente (Python 3.12 + opencv-python, mediapipe e numpy).
+   - Digite seu nome sem espacos ou acentos (ex: joao).
+
+3. Como gravar cada gesto (meta: 200 fotos de cada):
+   - Aperte a tecla [0], [1], [2], [3], [4] ou [5] para escolher o numero de dedos.
+   - Faca o gesto na frente da webcam (pode usar 1 ou as 2 maos ao mesmo tempo!).
+   - Aperte [ESPACO] para comecar a gravar, mexa a mao devagar (aproxime, afaste,
+     incline um pouco) ate chegar perto de 200 fotos.
+   - Aperte [ESPACO] para pausar e mude para o proximo numero.
+   - Aperte [Q] para sair.
+
+4. Como enviar:
+   - Apos terminar, compacte (.zip) a pasta "Dados_Coletados" que foi criada
+     e envie de volta!
