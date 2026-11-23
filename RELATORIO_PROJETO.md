@@ -46,6 +46,7 @@ Ao conectar a webcam (via DroidCam) e executar o sistema ao vivo, identificamos 
 ### Etapa 4: Criação do Banco de Dados Próprio e Coleta Colaborativa
 Para resolver o *domain shift*, criamos um kit leve e independente (`kit_coleta_amigos/`) contendo um coletor via webcam (`coletar_dados.py`) que **não exige PyTorch nem Pygame** e instala Python/dependências automaticamente (`iniciar_coleta.bat`).
 - Coletamos ao todo **6.161 imagens próprias** com **5 participantes** (`felipe`: 1.319; `bruno`: 1.237; `marcela`: 1.212; `silas`: 1.211; `raphaela`: 1.182), distribuídas entre as 6 classes (`0`: 1.018; `1`: 1.055; `2`: 816; `3`: 1.066; `4`: 1.165; `5`: 1.041), utilizando **exatamente a mesma função geradora de silhuetas** da aplicação ao vivo.
+- Tanto a base externa quanto a base própria estão arquivadas para download no **[Google Drive (Imagens Gerador de Acordes)](https://drive.google.com/drive/folders/173zo6Y7tuHGPR5r2Pa1iWQtV7Miz9BXu)**.
 - Na primeira rodada com 2 participantes (2.556 imagens, 5 épocas), a acurácia de validação atingiu **94,30%**. Com a expansão para 5 participantes (6.161 imagens) e 10 épocas (`treinar_modelo.bat`), o modelo final convergiu para **96,10%** na validação sem *overfitting*.
 
 ### Etapa 5: Síntese Sonora e Controles Físicos de Expressividade

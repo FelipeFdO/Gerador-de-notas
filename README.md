@@ -85,8 +85,12 @@ python src/app_webcam.py
 
 ---
 
-## Coleta de Novos Dados e Re-treinamento
+## Bases de Imagens (Dataset) e Re-treinamento
 
+As bases completas de imagens usadas nos experimentos estão disponíveis no Google Drive:
+- **[Acessar Bases de Imagens no Google Drive](https://drive.google.com/drive/folders/173zo6Y7tuHGPR5r2Pa1iWQtV7Miz9BXu)** (`Dados_Coletados_Equipe.zip` com 6.161 imagens próprias e `Dados_Mao_Externa.zip` com 12.006 imagens externas).
+
+Para coletar novos dados e re-treinar:
 1. Envie a pasta `kit_coleta_amigos/` compactada para colaboradores — o `iniciar_coleta.bat` instala Python e dependências leves automaticamente.
 2. Coloque as imagens `.png` geradas em `kit_coleta_amigos/Dados_Coletados/`.
 3. Dê um duplo clique em `treinar_modelo.bat` (ou execute `python src/treinar.py`).
